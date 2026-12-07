@@ -1,0 +1,126 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.unpri.charactermanager.view.CharacterController"
+            prefWidth="1000"
+            prefHeight="700"
+            style="-fx-background-color: #F3F5FA;">
+
+    <top>
+        <HBox alignment="CENTER_LEFT"
+              spacing="15"
+              style="-fx-background-color: #172554; -fx-padding: 22;">
+
+            <VBox spacing="4">
+                <Label text="CHARACTER MANAGER"
+                       style="-fx-text-fill: white; -fx-font-size: 23px; -fx-font-weight: bold;"/>
+
+                <Label text="Manage your heroes and adventures"
+                       style="-fx-text-fill: #BFDBFE; -fx-font-size: 12px;"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <VBox alignment="CENTER_RIGHT" spacing="4">
+                <Label text="TOTAL CHARACTERS"
+                       style="-fx-text-fill: #BFDBFE; -fx-font-size: 10px;"/>
+
+                <Label fx:id="countLabel"
+                       text="0 Characters"
+                       style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+            </VBox>
+        </HBox>
+    </top>
+
+    <left>
+        <VBox spacing="15"
+              prefWidth="290"
+              style="-fx-background-color: white; -fx-padding: 25;">
+
+            <Label text="ADD NEW CHARACTER"
+                   style="-fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #172554;"/>
+
+            <Separator/>
+
+            <Label text="Character Name"/>
+            <TextField fx:id="nameField"
+                       promptText="Enter character name"/>
+
+            <Label text="Character Type"/>
+            <ComboBox fx:id="typeCombo"
+                      promptText="Select character type"
+                      maxWidth="Infinity"/>
+
+            <Label text="Character Level"/>
+            <Spinner fx:id="levelSpinner"
+                     editable="true"
+                     maxWidth="Infinity"/>
+
+            <Label fx:id="messageLabel"
+                   text=""
+                   wrapText="true"
+                   style="-fx-text-fill: #DC2626;"/>
+
+            <Button text="Save Character"
+                    onAction="#handleSave"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #2563EB; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 11;"/>
+
+            <Button text="Reset Form"
+                    onAction="#handleReset"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #E2E8F0; -fx-text-fill: #172554; -fx-padding: 10;"/>
+
+            <Separator/>
+
+            <Label text="AVERAGE LEVEL"
+                   style="-fx-font-size: 11px; -fx-text-fill: #64748B;"/>
+
+            <Label fx:id="averageLabel"
+                   text="0.0"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2563EB;"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 25;">
+
+            <Label text="Your Characters"
+                   style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #172554;"/>
+
+            <Label text="Manage all your registered characters here."
+                   style="-fx-text-fill: #64748B;"/>
+
+            <ScrollPane fitToWidth="true"
+                        VBox.vgrow="ALWAYS"
+                        style="-fx-background-color: transparent; -fx-background: transparent;">
+
+                <content>
+                    <VBox fx:id="cardsBox"
+                          spacing="12"
+                          style="-fx-padding: 10;">
+                    </VBox>
+                </content>
+
+            </ScrollPane>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER_LEFT"
+              style="-fx-background-color: white; -fx-padding: 13 25;">
+
+            <Label fx:id="statusLabel"
+                   text="Ready"
+                   style="-fx-text-fill: #64748B; -fx-font-size: 11px;"/>
+
+        </HBox>
+    </bottom>
+
+</BorderPane>
