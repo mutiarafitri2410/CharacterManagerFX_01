@@ -1,0 +1,36 @@
+
+# Compiled Java files
+*.class
+
+# Maven build output
+target/
+
+# Log files
+*.log
+
+# IDE - Visual Studio Code
+.vscode/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
