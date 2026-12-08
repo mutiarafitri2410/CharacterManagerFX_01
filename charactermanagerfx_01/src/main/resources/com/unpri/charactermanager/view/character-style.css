@@ -51,3 +51,26 @@
     -fx-border-color: #5267d8;
     -fx-background-color: #f9faff;
 }
+.section-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #26334d;
+}
+
+.status-label {
+    -fx-text-fill: #5267d8;
+    -fx-font-size: 12px;
+}
+
+.message-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.statistics-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 18px;
+    -fx-border-color: #e2e7f0;
+    -fx-border-radius: 12px;
+}
