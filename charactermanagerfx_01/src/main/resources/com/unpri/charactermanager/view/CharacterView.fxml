@@ -49,18 +49,25 @@
             <Separator/>
 
             <Label text="Character Name"/>
-            <TextField fx:id="nameField"
-                       promptText="Enter character name"/>
+            <TextField
+    fx:id="nameField"
+    promptText="Enter character name"
+    styleClass="input-field"
+/>
 
             <Label text="Character Type"/>
-            <ComboBox fx:id="typeCombo"
-                      promptText="Select character type"
-                      maxWidth="Infinity"/>
+            <ComboBox
+    fx:id="typeCombo"
+    promptText="Select character type"
+    styleClass="input-field"
+/>
 
             <Label text="Character Level"/>
-            <Spinner fx:id="levelSpinner"
-                     editable="true"
-                     maxWidth="Infinity"/>
+            <Spinner
+    fx:id="levelSpinner"
+    editable="true"
+    styleClass="input-field"
+/>
 
             <Label fx:id="messageLabel"
                    text=""
@@ -89,7 +96,11 @@
     </left>
 
     <center>
-        <VBox spacing="15" style="-fx-padding: 25;">
+        <VBox
+    fx:id="cardsBox"
+    spacing="12"
+    styleClass="cards-container"
+/>
 
             <Label text="Your Characters"
                    style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #172554;"/>
