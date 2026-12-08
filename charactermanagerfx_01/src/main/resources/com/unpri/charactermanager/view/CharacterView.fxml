@@ -96,7 +96,11 @@
     </left>
 
     <center>
-        <VBox spacing="15" style="-fx-padding: 25;">
+        <VBox
+    fx:id="cardsBox"
+    spacing="12"
+    styleClass="cards-container"
+/>
 
             <Label text="Your Characters"
                    style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #172554;"/>

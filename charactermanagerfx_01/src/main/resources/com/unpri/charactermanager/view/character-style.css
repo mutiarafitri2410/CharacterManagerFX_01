@@ -41,3 +41,13 @@
 .text-muted {
     -fx-text-fill: #8290a8;
 }
+.cards-container {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+    -fx-spacing: 12px;
+}
+
+.card:hover {
+    -fx-border-color: #5267d8;
+    -fx-background-color: #f9faff;
+}
