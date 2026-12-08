@@ -74,3 +74,34 @@
     -fx-border-color: #e2e7f0;
     -fx-border-radius: 12px;
 }
+
+/* Interactive button effects */
+.button {
+    -fx-transition: all 0.2s ease-in-out;
+}
+
+.button:pressed {
+    -fx-background-color: #34469f;
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+/* Character card appearance */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-border-color: #e2e7f0;
+    -fx-border-radius: 12px;
+    -fx-padding: 18px;
+}
+
+.card:hover {
+    -fx-border-color: #5267d8;
+    -fx-background-color: #f5f7ff;
+}
+
+/* Application section spacing */
+.cards-container {
+    -fx-spacing: 14px;
+    -fx-padding: 12px;
+}
